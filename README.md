@@ -1,4 +1,13 @@
-# 中文版
+# 前端与跨端开发笔记
+
+| 方向 | 笔记目录 |
+| --- | --- |
+| Web 基础 | [HTML 与 CSS](./01.HTML%2BCSS/) · [JavaScript](./02.JS/) · [TypeScript](./03.TS/) |
+| 框架与项目 | [Vue](./04.Vue/) · [Vue 项目](./05.Vue%E9%A1%B9%E7%9B%AE/) · [Nuxt](./12.Nuxt/) · [数据可视化](./11.%E6%95%B0%E5%AD%97%E5%8F%AF%E8%A7%86%E5%8C%96/) |
+| 小程序和移动端 | [微信小程序](./06.%E5%BE%AE%E4%BF%A1%E5%B0%8F%E7%A8%8B%E5%BA%8F/) · [UniApp](./07.Uniapp/) · [鸿蒙](./08.%E9%B8%BF%E8%92%99%E5%BC%80%E5%8F%91/) · [Flutter](./10.Flutter/) |
+| 服务端 | [Node.js](./09.Node.js/) |
+
+[Java 与数据库笔记](https://github.com/YouRen1320/Java-Note) · [全栈学习计划](https://github.com/YouRen1320/fullstack-study-notes)
 
 ## 简介
   该项目整合了目前我所接触的前端、后端和跨端开发中积累的笔记和技术文档。笔记涵盖了HTML、CSS、JavaScript、TypeScript、Vue.js、微信小程序、UniApp、鸿蒙开发、Node.js以及Flutter等多个技术栈。每个技术栈都有独立的文件夹进行分类，方便查阅和管理。
